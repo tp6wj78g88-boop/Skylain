@@ -1,0 +1,23 @@
+{
+  "name": "Neon Rain: Midnight Grid",
+  "short_name": "Neon Rain",
+  "description": "Ночные гонки в дождливом городе: свободный мир, трафик, полиция, тюнинг",
+  "start_url": ".",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
